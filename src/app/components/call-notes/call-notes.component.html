@@ -1,0 +1,8 @@
+<div class="chat-container">
+  <div *ngFor="let msg of messages">
+    <b>{{msg.sender}}:</b> {{msg.text}}
+  </div>
+
+  <button (click)="startListening()" [disabled]="listening"> Start Listening</button>
+  <button (click)="summarizeConversation()">Summarize Conversation</button>
+</div>
